@@ -11,7 +11,7 @@
     {
       "binding": "DB",
       "database_name": "likesun-building-cms",
-      "database_id": "REPLACE_ON_DEPLOY"
+      "database_id": "8cf3fed4-68f0-4fef-8fd2-95d1212bc84b"
     }
   ]
 }
