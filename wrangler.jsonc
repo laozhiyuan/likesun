@@ -1,5 +1,5 @@
 {
-  "name": "likesun-building",
+  "name": "likesun",
   "main": "worker.mjs",
   "compatibility_date": "2026-11-18",
   "assets": {
