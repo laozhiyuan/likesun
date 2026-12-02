@@ -1,0 +1,58 @@
+﻿Likesun Building — Cloudflare 可编辑网站部署包
+
+本包使用 Cloudflare Workers + 静态资源 + D1 数据库，无需自备服务器。
+这不是单纯的静态 Pages 上传包，请按下列步骤部署整个项目。
+
+一、首次部署（Windows）
+1. 将整个压缩包解压到一个文件夹，不要直接在压缩包中运行。
+2. 安装 Node.js 22 或更新的 LTS 版本：https://nodejs.org/
+3. 双击“部署到Cloudflare.bat”。首次会下载 Wrangler 部署工具。
+4. 浏览器会打开 Cloudflare 登录与授权页面，登录你的网站所属账号并允许部署。
+5. 程序会创建或复用 likesun-building-cms 数据库、初始化表，并上传网站。
+6. 部署完成后，窗口会显示 https://likesun-building.<你的子域名>.workers.dev。
+   这是网站地址，地址后加 /admin.html 就是后台。
+7. 若账号尚未开通 workers.dev 子域名，按 Cloudflare 提示先完成子域名设置再重试。
+
+二、管理员
+初始用户名：admin
+初始密码：122333aa
+密码规则：至少 8 个字符，不强制大小写、数字或特殊符号组合。
+后台保留修改管理员密码入口；密码以加盐哈希形式存于 D1，不作为公开静态文件发布。
+登录有效期 24 小时。修改密码后其他设备会退出。
+
+三、线上编辑
+打开 /admin.html 登录，可以修改首页技术介绍、型材参数、新闻、工程案例、邮箱、社媒等现有后台栏目。
+图片上传支持 PNG、JPEG、GIF、WebP，单张最多 8 MB。
+上传图片、网站内容、密码均持久保存在 Cloudflare D1；重启电脑不影响线上访问。
+上传后仍需点击后台保存按钮，才能更新网站内容。
+首页固定布局及没有对应后台字段的文案，仍需修改项目文件后重新部署。
+D1 初始内容来自 initial-content.json，首次后台保存后以数据库内容为准。
+
+四、绑定自己的域名
+在 Cloudflare 控制台打开 Workers & Pages → likesun-building → Settings → Domains & Routes → Add → Custom Domain，添加已托管到 Cloudflare 的域名。
+绑定后从自己的域名访问 /admin.html。建议同时在后台 SEO 和域名中更新 canonical URL。
+
+五、以后重新部署
+在同一文件夹再次运行部署程序即可。保留 wrangler.jsonc 中的数据库 ID。
+初始化使用 INSERT OR IGNORE，不会重置已有密码；部署不会覆盖 D1 中已保存的内容或图片。
+请勿删除 Cloudflare 中的 D1 数据库，否则线上修改将丢失。
+Cloudflare 免费额度受账号当前政策约束，图片存储与读取计入 D1 配额。
+在有多个 Cloudflare 账号时，按工具提示选择目标账号；也可在 wrangler.jsonc 中添加 account_id。
+
+六、手动命令（可选）
+npm install
+node deploy.mjs
+
+七、打包验证
+已检查脚本语法，使用 SQLite 执行实际数据库表与接口测试：
+正确/错误登录、未登录禁止保存、跨站请求拦截、内容保存读取、多块图片上传下载、修改密码、退出登录。
+本包尚未连接你的 Cloudflare 账号，实际域名与线上可用状态以部署成功后的输出为准。
+
+八、文件说明
+public/：公开网站文件和现有图片。
+worker.mjs：线上 API、认证、图片和动态页面接口。
+schema.sql：D1 表结构和初始密码哈希，仅部署工具读取。
+initial-content.json：当前网站初始内容，未放入公开目录。
+wrangler.jsonc：Cloudflare 部署配置。
+deploy.mjs：登录、创建数据库、初始化和部署程序。
+原来本地 1.1 网站及此前备份未修改。

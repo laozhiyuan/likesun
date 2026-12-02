@@ -1,0 +1,13 @@
+{
+  "name": "likesun-cloudflare",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "node deploy.mjs",
+    "dev": "wrangler dev",
+    "test": "node --test tests.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

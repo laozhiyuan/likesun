@@ -1,0 +1,921 @@
+{
+  "site": {
+    "title": "Aluminum-Plastic Co-Extruded Curtain Wall Profiles | Likesun Building",
+    "description": "Aluminum-plastic co-extruded curtain wall framing in 120, 150 and 180 series, with profile selection and facade engineering support. Window and door profiles are available as supporting options.",
+    "ogTitle": "Aluminum-Plastic Co-Extruded Curtain Wall Profiles | Likesun Building",
+    "ogDescription": "Proprietary research, landmark public-building experience and expert engineering support for low-carbon curtain wall profiles from China.",
+    "ogImage": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1600&q=85",
+    "canonical": "https://likesunbuilding.com/"
+  },
+  "brand": {
+    "name": "Likesun Building"
+  },
+  "hero": {
+    "kicker": "PROFILE MANUFACTURING + FACADE ENGINEERING",
+    "title": "Aluminum–Plastic Co-Extruded Profiles for Curtain Walls & Windows",
+    "backgroundImage": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=2100&q=88"
+  },
+  "intro": {
+    "title": "Start with the profile. Plan the whole facade.",
+    "text": "Explore curtain wall mullions, transoms and supporting window and door profiles, with project-specific support for thermal performance, structural checks and connection detailing.",
+    "tags": "Profile manufacturing | Engineering support | Project coordination"
+  },
+  "ctas": [
+    {
+      "label": "Who we are",
+      "url": "article.html?id=who-we-are",
+      "articleId": "who-we-are"
+    },
+    {
+      "label": "Technology",
+      "url": "article.html?id=technology",
+      "articleId": "technology"
+    },
+    {
+      "label": "Product",
+      "url": "article.html?id=product",
+      "articleId": "product"
+    }
+  ],
+  "markets": {
+    "title": "Global Facade Challenges, Engineered Solutions",
+    "items": [
+      {
+        "label": "Asia Pacific and RCEP",
+        "url": "article.html?id=market-asia-rcep",
+        "articleId": "market-asia-rcep",
+        "image": "assets/images/market-asia-singapore.jpg",
+        "alt": "Marina Bay Sands and the ArtScience Museum in Singapore"
+      },
+      {
+        "label": "Middle East",
+        "url": "article.html?id=market-middle-east",
+        "articleId": "market-middle-east",
+        "image": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=82",
+        "alt": "Middle East skyline for high-temperature facade projects"
+      },
+      {
+        "label": "European Union",
+        "url": "article.html?id=market-eu",
+        "articleId": "market-eu",
+        "image": "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=900&q=82",
+        "alt": "European city skyline for low-carbon facade projects"
+      },
+      {
+        "label": "Eastern Europe",
+        "url": "article.html?id=market-eastern-europe",
+        "articleId": "market-eastern-europe",
+        "image": "assets/images/market-eastern-europe-moscow.jpg",
+        "alt": "Saint Basil's Cathedral in Moscow, Eastern Europe"
+      },
+      {
+        "label": "Australia & New Zealand",
+        "url": "article.html?id=market-anz",
+        "articleId": "market-anz",
+        "image": "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=900&q=82",
+        "alt": "Australia and New Zealand skyline for durable facade systems"
+      },
+      {
+        "label": "Africa & Central Asia",
+        "url": "article.html?id=market-africa-central-asia",
+        "articleId": "market-africa-central-asia",
+        "image": "assets/images/market-africa-pyramids.jpg",
+        "alt": "Pyramids of Giza in Egypt, an iconic African architectural landmark"
+      }
+    ]
+  },
+  "facades": {
+    "title": "Aluminum-Plastic Facade Systems, Engineered for Performance",
+    "text": "Our expertise extends from proprietary research and development to proven applications in public buildings. Experienced facade engineers provide wind load calculations, thermal simulation, BIM connection details, carbon data and support for local code compliance.",
+    "cards": [
+      {
+        "title": "Pioneering Research & Development",
+        "text": "We pioneered aluminum-plastic co-extrusion composite thermal break technology and hold independent profile system patents for curtain wall mullions and transoms.",
+        "image": "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=1000&q=82",
+        "alt": "Precision manufacturing for aluminum-plastic co-extrusion curtain wall profiles",
+        "url": "mailto:sales@likesunbuilding.com?subject=Original%20co-extrusion%20technology",
+        "linkLabel": "Discover"
+      },
+      {
+        "title": "Experience in Landmark Projects",
+        "text": "Our curtain wall profile technology has been used in landmark projects, including Guangzhou Baiyun International Airport, Guangzhou Asian Games Town Gymnasium and major green public buildings.",
+        "image": "https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=1000&q=82",
+        "alt": "Landmark public building curtain wall project",
+        "url": "mailto:sales@likesunbuilding.com?subject=Landmark%20project%20references",
+        "linkLabel": "Discover"
+      },
+      {
+        "title": "End-to-end engineering support",
+        "text": "Our in-house facade engineers provide wind load verification, U-value simulation, BIM connection details, LCA support and project-specific design optimization.",
+        "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1000&q=82",
+        "alt": "Facade engineers reviewing curtain wall drawings and calculations",
+        "url": "mailto:sales@likesunbuilding.com?subject=Engineer%20technical%20solution",
+        "linkLabel": "Discover"
+      },
+      {
+        "title": "Sustainable thermal break profile systems",
+        "text": "A continuous thermal break, reduced aluminum use, a lower carbon footprint, lighter shipping loads and weather-resistant exterior aluminum help projects meet energy-efficiency goals worldwide.",
+        "image": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1000&q=82",
+        "alt": "Technical drawings for low-carbon thermal break curtain wall profiles",
+        "url": "mailto:sales@likesunbuilding.com?subject=Thermal%20break%20curtain%20wall%20profiles",
+        "linkLabel": "Discover"
+      }
+    ]
+  },
+  "viewpoints": {
+    "title": "Landmark Projects",
+    "cards": [
+      {
+        "title": "Airports & Transport Hubs",
+        "image": "assets/images/project-baiyun-airport.jpg",
+        "alt": "Guangzhou Baiyun International Airport terminal building",
+        "url": "article.html?id=project-airport",
+        "articleId": "project-airport"
+      },
+      {
+        "title": "Stadiums & Sports Venues",
+        "image": "assets/images/project-asian-games.jpg",
+        "alt": "Guangzhou Asian Games Town Gymnasium",
+        "url": "article.html?id=project-stadium",
+        "articleId": "project-stadium"
+      },
+      {
+        "title": "Commercial Complexes & Office Buildings",
+        "image": "assets/images/project-scut-admin.jpg",
+        "alt": "Administration Building of South China University of Technology",
+        "url": "article.html?id=project-commercial",
+        "articleId": "project-commercial"
+      },
+      {
+        "title": "Green & Low-Carbon Public Buildings",
+        "image": "assets/images/project-dapeng-hospital.jpg",
+        "alt": "Shenzhen Dapeng Hospital building",
+        "url": "article.html?id=project-green-public",
+        "articleId": "project-green-public"
+      }
+    ],
+    "actions": [
+      {
+        "label": "Request Project References",
+        "url": "mailto:sales@likesunbuilding.com?subject=Project%20case%20references"
+      },
+      {
+        "label": "Request a Technical Proposal",
+        "url": "mailto:sales@likesunbuilding.com?subject=Request%20engineer%20technical%20solution"
+      }
+    ]
+  },
+  "footer": {
+    "copyright": "Copyright 2026 Likesun Building. All rights reserved.",
+    "links": [
+      {
+        "label": "sales@likesunbuilding.com",
+        "url": "mailto:sales@likesunbuilding.com"
+      },
+      {
+        "label": "likesunbuilding.com",
+        "url": "https://likesunbuilding.com/"
+      }
+    ]
+  },
+  "material": {
+    "title": "An aluminum core.\nA thermal polymer layer.\nOne composite profile.",
+    "description": "Aluminum–plastic co-extrusion brings a structural aluminum core together with a polymer layer that limits heat transfer through the framing. Section design, a stable material interface and precise fabrication connect the material concept to a complete curtain wall.",
+    "image": "assets/images/technology/composite-section.png",
+    "alt": "Illustrated curtain wall framing section from the technical presentation",
+    "caption": "Curtain wall section illustration showing the framing and connection geometry. Project-specific sections are available for review.",
+    "linkLabel": "Explore curtain wall sections",
+    "linkUrl": "profiles.html",
+    "points": [
+      {
+        "title": "Structural aluminum core",
+        "text": "The aluminum component provides the load-bearing framework. Mullion and transom selection follows the project spans, wind loads, supports and connections."
+      },
+      {
+        "title": "Thermal polymer layer",
+        "text": "A formulated polymer layer adds thermal resistance within the profile. Glazing, seals and perimeter details complete the thermal design."
+      },
+      {
+        "title": "A controlled composite interface",
+        "text": "Co-extrusion, cooling and interface checks work together to maintain section geometry and the bond between the aluminum and polymer."
+      }
+    ]
+  },
+  "updatedAt": "2026-11-09T09:59:29.116Z",
+  "homepageHeadings": [
+    {
+      "id": "products",
+      "title": "Start with what\nyou need to build."
+    },
+    {
+      "id": "engineering",
+      "title": "Bring your drawings.\nDefine the next steps."
+    },
+    {
+      "id": "resources",
+      "title": "Know what the\nperformance data means."
+    },
+    {
+      "id": "projects",
+      "title": "Public buildings.\nPractical experience."
+    },
+    {
+      "id": "team",
+      "title": "One conversation.\nConnected expertise."
+    },
+    {
+      "id": "markets",
+      "title": "Where is your project?"
+    },
+    {
+      "id": "faq",
+      "title": "Questions that help\nmove a project forward."
+    },
+    {
+      "id": "contact",
+      "title": "Start with your drawings\nor performance targets."
+    }
+  ],
+  "projectArticles": [
+    {
+      "id": "project-caofeidian-party-school",
+      "title": "Aluminum-Plastic Co-Extruded Windows for the Caofeidian District Party School Relocation Project",
+      "cardTitle": "Caofeidian District Party School",
+      "eyebrow": "Ultra-low-energy public building",
+      "date": "",
+      "pinned": false,
+      "lead": "A case study of Series 104 co-extruded profiles, triple glazing and outboard window installation in an ultra-low-energy educational building.",
+      "summary": "Thermal continuity, acoustic comfort and installation detailing for a public teaching and conference facility.",
+      "heroImage": "assets/images/project-cases/01_曹妃甸区委党校_project.jpg",
+      "sections": [
+        {
+          "title": "A complete envelope system for an ultra-low-energy building",
+          "paragraphs": [
+            "The Caofeidian District Party School relocation project places aluminum-plastic co-extruded windows within the wider envelope strategy of an ultra-low-energy public building. Teaching, conferences and group learning create changing occupancy and operating schedules. The windows must therefore address winter insulation, acoustic comfort, daylight and practical building management together.",
+            "A Yiheng case study published by the Green Building research platform identifies Series 104 aluminum-plastic co-extruded profiles, a design whole-window thermal transmittance of K ≤ 1.0 W/(m²·K), a reported sound-insulation requirement above 40 dB and outboard installation coordinated with external wall insulation. These are reported project design requirements, rather than independently verified as-built results presented here. The assessment concerns the whole system: glass, frame, sash, subframe and wall-opening connections.",
+            "Regular window openings help establish a clear public-building elevation. Nevertheless, window dimensions and opening proportions should respond to room depth, occupancy and ventilation arrangements rather than facade appearance alone."
+          ],
+          "image": "assets/images/project-cases/01_曹妃甸区委党校_project.jpg",
+          "imageAlt": "A complete envelope system for an ultra-low-energy building",
+          "caption": "Project rendering reproduced from the supplied source material."
+        },
+        {
+          "title": "Profile, glazing and edge-of-glass performance",
+          "paragraphs": [
+            "The material concept combines an aluminum load-bearing skeleton with a co-extruded PVC layer to improve frame thermal performance. The relationship between metal, plastic and cavities must be checked against the particular series drawings and test information; co-extrusion does not give every series the same U-value.",
+            "The published glazing build-up is 5 Low-E + 16 Ar + 5 + 16 Ar + 5 Low-E, with a warm-edge spacer. Low-emissivity coatings and argon-filled cavities address heat transfer through the glazing, while the spacer helps reduce the edge thermal bridge. Whole-window performance must remain distinct from centre-of-glass performance: frame area, glazing perimeter and the number of opening sashes affect the final result.",
+            "Orientation-specific checks should include solar gains, shading and daylight. Acoustic performance also depends on the complete window and its installation joint; glass thickness alone cannot establish the sound-insulation rating."
+          ],
+          "image": "assets/images/project-cases/01_曹妃甸区委党校_profile.jpg",
+          "imageAlt": "Profile, glazing and edge-of-glass performance",
+          "caption": "Manufacturer product illustration, not a close-up of an installed project window."
+        },
+        {
+          "title": "Outboard supports, airtightness and moisture control",
+          "paragraphs": [
+            "The published case describes an energy-saving subframe with vapour-open and vapour-control membranes. These details aim to maintain insulation continuity around the frame while providing defined routes for airtightness, rain protection and drying.",
+            "Outboard installation increases the distance between the window and the supporting wall plane. Brackets, anchors and subframes must transfer self-weight, wind loads and operating actions to the aluminum load-bearing components and primary structure. Neither the PVC surface layer nor the insulation should be treated as the structural support.",
+            "Anchor resistance, connection deformation and installation tolerances need coordinated checks. Metal brackets may introduce local thermal bridges, requiring two- or three-dimensional thermal analysis where appropriate. Membrane corners, sills and anchor penetrations should be resolved in detailed drawings and a site mock-up, with moisture-control layers selected for the climate and wall construction."
+          ],
+          "image": "assets/images/project-cases/passive.png",
+          "imageAlt": "Outboard supports, airtightness and moisture control",
+          "caption": "Original Chinese-language design-analysis illustration retained from the supplied package. Concept only, not a construction drawing."
+        },
+        {
+          "title": "Verification, commissioning and maintenance",
+          "paragraphs": [
+            "Before repetitive installation, a representative window and wall-opening mock-up should be used to review corner assembly, seals, hardware support, drainage and perimeter waterproofing. Triple glazing increases sash weight, making the alignment of hinges, locking points and screws with the structural skeleton especially important.",
+            "On-site verification should address airtightness and watertightness. Building airtightness testing and infrared inspection may help identify weak perimeter details where required. Passing a sample-window test does not automatically demonstrate that every installed opening is satisfactory.",
+            "Maintenance should include cleaning drainage holes, inspecting sealants and gaskets, adjusting hardware and keeping replacement records. The lesson is not to impose one heavy window configuration on every public building, but to turn material potential into envelope performance that can be calculated, installed and verified."
+          ],
+          "image": "assets/images/project-cases/load.png",
+          "imageAlt": "Verification, commissioning and maintenance",
+          "caption": "Original Chinese-language illustration: window load transfer and site verification. Design-analysis concept."
+        },
+        {
+          "title": "Sources and project information",
+          "paragraphs": [
+            "This article is an English adaptation of the supplied case study and publicly attributed manufacturer references. It does not establish a Likesun supply scope or independently certify project performance. Manufacturer sample images illustrate products and should not be treated as proof of the exact sections installed."
+          ],
+          "sources": [
+            {
+              "label": "Green Building platform: Yiheng case studies and specifications",
+              "url": "https://www.gba.org.cn/h-nd-3368.html"
+            },
+            {
+              "label": "Dongying Yiheng: Caofeidian project case",
+              "url": "http://www.yihengxc.com/show-15-16.html"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Green Building platform: Yiheng case studies and specifications",
+          "url": "https://www.gba.org.cn/h-nd-3368.html"
+        },
+        {
+          "label": "Dongying Yiheng: Caofeidian project case",
+          "url": "http://www.yihengxc.com/show-15-16.html"
+        }
+      ]
+    },
+    {
+      "id": "project-yutian-school",
+      "title": "Aluminum-Plastic Co-Extruded Windows for a School Project in Yutian, Hebei",
+      "cardTitle": "Yutian School Project, Hebei",
+      "eyebrow": "Prefabricated education building",
+      "date": "",
+      "pinned": false,
+      "lead": "Series 66 windows illustrate how thermal and acoustic requirements can be coordinated with standard openings and prefabricated school construction.",
+      "summary": "An education-building case study covering triple glazing, outboard installation, interface tolerances and student safety.",
+      "heroImage": "assets/images/project-cases/02_河北玉田学校_project.jpg",
+      "sections": [
+        {
+          "title": "Matching windows to a prefabricated campus",
+          "paragraphs": [
+            "The Yiheng case study published by the Green Building platform identifies this scheme as the “Hebei Province Yutian School Project” and reports a prefabrication rate of 75%. The available source does not identify the specific school name. It records Series 66 aluminum-plastic co-extruded profiles, a design whole-window K-value no greater than 1.6 W/(m²·K), a sound-insulation requirement above 35 dB and outboard installation.",
+            "Classrooms alternate between concentrated occupancy, break-time ventilation and periods without occupants. The window design therefore needs reliable insulation and acoustic separation alongside convenient operation. The relevance of this case is the coordination of the window series, glazing, repeated openings and prefabricated construction, rather than simply selecting the thickest profile.",
+            "Regular openings, consistent frame colours and standard divisions can support quality control. Sill height, views and opening arrangements should first respond to student safety, classroom sightlines and desk-level daylight."
+          ],
+          "image": "assets/images/project-cases/02_河北玉田学校_project.jpg",
+          "imageAlt": "Matching windows to a prefabricated campus",
+          "caption": "Project rendering; the source identifies the scheme only as the Hebei Province Yutian School Project."
+        },
+        {
+          "title": "Series 66 profiles and triple glazing",
+          "paragraphs": [
+            "The reported glazing configuration is 5 Low-E + 12 Ar + 5 + 12 Ar + 5: three panes with two argon-filled cavities. It forms a complete external window with Series 66 co-extruded profiles. The aluminum skeleton supports the frame and sash, while the co-extruded PVC layer contributes to improved frame insulation.",
+            "Energy performance should not be ranked by series number alone, and centre-of-glass values cannot replace whole-window values. Actual dimensions, frame-to-glass proportions, opening sashes and glazing-edge details should be included in calculation or testing of the selected window type.",
+            "Daylight, glare and solar radiation require coordinated consideration. The same glazing can produce different conditions on different orientations. Continuous seals and effective hardware compression matter for acoustic performance, while high-airtightness windows must be paired with an appropriate natural or mechanical ventilation strategy."
+          ],
+          "image": "assets/images/project-cases/02_河北玉田学校_profile.jpg",
+          "imageAlt": "Series 66 profiles and triple glazing",
+          "caption": "Manufacturer co-extruded profile illustration. The actual project section should be confirmed against Series 66 documentation."
+        },
+        {
+          "title": "Opening tolerances and structural connections",
+          "paragraphs": [
+            "The main interface issues are opening tolerances, installation sequence and the relationship between structural restraint and flexible sealing. The case describes an energy-saving subframe, a prefabricated flexible connection and outboard installation. A flexible connection must not be interpreted as permission to omit reliable structural support.",
+            "Window weight, wind and operating actions must pass through fixings to the primary structure. Elastic seals accommodate movement and maintain sealing; they do not replace load-bearing connections. Before prefabricated components are manufactured, opening modules, subframe positions, permitted deviations and reserved fixing points should be coordinated.",
+            "Anchors should be selected with the structural conditions in mind, avoiding unsuitable edges and reinforcement conflicts. Temporary support during outboard installation must remain reliable while the frame is levelled. Standard window types improve repeatability, but corners, ends and wall transitions may still require distinct details."
+          ],
+          "image": "assets/images/project-cases/prefab.png",
+          "imageAlt": "Opening tolerances and structural connections",
+          "caption": "Original Chinese-language illustration: coordination from prefabricated opening design to handover. Concept only."
+        },
+        {
+          "title": "Safety, installation quality and long-term use",
+          "paragraphs": [
+            "Frequently operated school windows need appropriate sash sizes and weights. Opening restrictors, fall prevention and safeguards against misuse should reflect the floor level and occupants. Safety glazing must be chosen for the location and applicable rules; “triple glazing” does not by itself establish safety compliance.",
+            "A complete site mock-up should verify the subframe, anchors, insulation filling, internal and external seals and sill drainage before bulk installation. Protect the PVC surfaces and sealing grooves from mortar, scratching and unsuitable cleaning.",
+            "At handover, check operating force, locking, drainage and perimeter leakage. Periodic inspections of gaskets, hardware and sealants can be scheduled during school holidays. Treating the window as a complete prefabricated component helps maintain thermal, acoustic, ventilation and maintenance requirements throughout delivery."
+          ],
+          "image": "assets/images/project-cases/school.png",
+          "imageAlt": "Safety, installation quality and long-term use",
+          "caption": "Original Chinese-language illustration: classroom daylight, ventilation and safety considerations."
+        },
+        {
+          "title": "Sources and project information",
+          "paragraphs": [
+            "This article is an English adaptation of the supplied case study and publicly attributed manufacturer references. It does not establish a Likesun supply scope or independently certify project performance. Manufacturer sample images illustrate products and should not be treated as proof of the exact sections installed."
+          ],
+          "sources": [
+            {
+              "label": "Green Building platform: Yutian case and specifications",
+              "url": "https://www.gba.org.cn/h-nd-3368.html"
+            },
+            {
+              "label": "Dongying Yiheng: co-extruded profile information",
+              "url": "http://www.yihengxc.com/show-45-21.html"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Green Building platform: Yutian case and specifications",
+          "url": "https://www.gba.org.cn/h-nd-3368.html"
+        },
+        {
+          "label": "Dongying Yiheng: co-extruded profile information",
+          "url": "http://www.yihengxc.com/show-45-21.html"
+        }
+      ]
+    },
+    {
+      "id": "project-nansha-hospital",
+      "title": "Aluminum-Plastic Co-Extruded Windows at the First Affiliated Hospital of Sun Yat-sen University, Nansha",
+      "cardTitle": "First Affiliated Hospital of Sun Yat-sen University, Nansha",
+      "eyebrow": "Healthcare building",
+      "date": "",
+      "pinned": false,
+      "lead": "An application analysis linking window-frame performance with hospital functional zoning, rain resistance and maintainability in a hot, humid climate.",
+      "summary": "Window detailing for healthcare spaces, with emphasis on sealing continuity, drainage, structural support and operational reliability.",
+      "heroImage": "assets/images/project-cases/03_中山一院南沙医院_project.jpg",
+      "sections": [
+        {
+          "title": "Window systems for different healthcare functions",
+          "paragraphs": [
+            "Guangzhou Lisheng includes the Nansha hospital of the First Affiliated Hospital of Sun Yat-sen University in its public project references. The published photograph shows glazed bands alternating with horizontal solid elements. Windows contribute both to facade order and to the indoor conditions experienced by patients, staff and equipment.",
+            "A hospital contains spaces with different acoustic, shading, ventilation and cleaning requirements. Window design should therefore be zoned by function rather than treated as the repetition of a single window type across the entire building.",
+            "Nansha has hot, humid summers and substantial rainfall. The envelope strategy needs coordinated responses to solar radiation, temperature and humidity differences and wind-driven rain. This case is useful for examining frame insulation, continuous seals and durable interfaces within a demanding healthcare operating environment."
+          ],
+          "image": "assets/images/project-cases/03_中山一院南沙医院_project.jpg",
+          "imageAlt": "Window systems for different healthcare functions",
+          "caption": "Project photograph reproduced from Guangzhou Lisheng’s published case material."
+        },
+        {
+          "title": "Thermal comfort without unsupported performance claims",
+          "paragraphs": [
+            "Co-extruded profiles combine an aluminum structural skeleton and a PVC layer to address structural and thermal requirements. Reducing unwanted heat transfer around the frame can help local comfort, but energy performance in a hot-summer climate also depends strongly on glazing solar gains, glazing area and shading.",
+            "Glass selection should reflect orientation, daylight and functional requirements, with building shading used to limit excessive solar radiation. For quieter spaces such as patient rooms, frame and sash seals, glazing and wall-opening joints must form a coordinated acoustic boundary.",
+            "The manufacturer’s case page does not publish the exact profile series, glazing build-up or whole-window test results for this hospital. These must be confirmed from project documents and test reports. Generic product data should not be extended to every window, fixed light or curtain wall unit on the building."
+          ],
+          "image": "assets/images/project-cases/03_中山一院南沙医院_profile.jpg",
+          "imageAlt": "Thermal comfort without unsupported performance claims",
+          "caption": "Lisheng co-extruded profile sample; not evidence of the installed hospital cross-section."
+        },
+        {
+          "title": "Rain protection, airtightness and cleaning access",
+          "paragraphs": [
+            "Sills, heads and vertical divisions need clear drainage routes. Small amounts of water entering construction cavities should be able to drain out, rather than relying entirely on a single external sealant bead. Drainage holes, pressure-equalisation cavities and external components must not obstruct one another, and perimeter waterproofing needs continuous connection with the wall system.",
+            "Wind-induced deformation of frames, mullions and fixings affects gasket compression. Structural verification and water-resistance detailing should therefore be developed together. Screws and brackets must connect reliably to the aluminum load-bearing components, with corrosion protection and dissimilar-metal compatibility considered.",
+            "Internal sills, corners and joints should be accessible for cleaning. Compatibility between PVC, cleaning agents and sealing materials needs confirmation. In rooms with controlled pressure or airflow, fixed or opening windows must follow the healthcare process and mechanical ventilation design."
+          ],
+          "image": "assets/images/project-cases/hospital.png",
+          "imageAlt": "Rain protection, airtightness and cleaning access",
+          "caption": "Original Chinese-language illustration: window design priorities for different hospital spaces."
+        },
+        {
+          "title": "Operational reliability and maintainable details",
+          "paragraphs": [
+            "High-airtightness windows can reduce uncontrolled infiltration, but cannot replace required fresh-air, exhaust or infection-control systems. Where natural ventilation is permitted, operating periods and management arrangements should be defined. Safety, fire-resistance or other specialist requirements need verified complete products rather than assumptions based on the profile material.",
+            "Full-size sample windows and actual-wall installation mock-ups should verify assembly, drainage and hardware, with particular attention to corners, sills and adjacent curtain wall interfaces. Site testing and staged inspections should trace leaks to their underlying construction causes instead of relying only on surface resealing.",
+            "After handover, records organised by floor and room can support inspections and replacement of glazing, gaskets, sealants and hardware while minimising disruption to care. Thermal potential becomes useful only when combined with functional zoning, weather resistance and practical maintenance."
+          ],
+          "image": "assets/images/project-cases/rain.png",
+          "imageAlt": "Operational reliability and maintainable details",
+          "caption": "Original Chinese-language illustration: coordinated rain protection, airtightness and load transfer."
+        },
+        {
+          "title": "Sources and project information",
+          "paragraphs": [
+            "This article is an English adaptation of the supplied case study and publicly attributed manufacturer references. It does not establish a Likesun supply scope or independently certify project performance. Manufacturer sample images illustrate products and should not be treated as proof of the exact sections installed."
+          ],
+          "sources": [
+            {
+              "label": "Guangzhou Lisheng: Nansha hospital project reference",
+              "url": "http://www.lisheng138.com/gongchenganli/112.html"
+            },
+            {
+              "label": "Guangzhou Lisheng: co-extruded profile 001",
+              "url": "http://www.lisheng138.com/lvsugongjichuang/64.html"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Guangzhou Lisheng: Nansha hospital project reference",
+          "url": "http://www.lisheng138.com/gongchenganli/112.html"
+        },
+        {
+          "label": "Guangzhou Lisheng: co-extruded profile 001",
+          "url": "http://www.lisheng138.com/lvsugongjichuang/64.html"
+        }
+      ]
+    },
+    {
+      "id": "project-shenzhen-capital-market-institute",
+      "title": "Aluminum-Plastic Co-Extruded Windows at Shenzhen Capital Market Institute",
+      "cardTitle": "Shenzhen Capital Market Institute",
+      "eyebrow": "Public training and education building",
+      "date": "",
+      "pinned": false,
+      "lead": "A case study of facade rhythm, solar control and durable window interfaces in a training and conference environment.",
+      "summary": "Coordinating regular glazing divisions with shading, connection design, quality control and long-term maintenance.",
+      "heroImage": "assets/images/project-cases/04_深圳资本市场学院_project.jpg",
+      "sections": [
+        {
+          "title": "Connecting facade expression with window performance",
+          "paragraphs": [
+            "Guangzhou Lisheng lists this reference as “Shenzhen Capital Institute.” The source photograph shows a public-building facade with horizontal overhangs, solid wall areas and regular glazing divisions. This makes it a useful case for examining the coordination between architectural expression and co-extruded window systems.",
+            "Training buildings accommodate teaching, discussion, conferences and supporting activities. Windows must reconcile daylight, acoustics, shading, views and everyday operation. Frame widths, opening-sash positions and vertical divisions should be considered as part of the whole elevation, not just as isolated colour choices.",
+            "The aluminum structural skeleton and PVC layer offer a composite material approach, but suitability for each opening still depends on dimensions, loads, thermal conditions and maintenance. A restrained, repetitive elevation places sustained demands on fabrication precision and consistent, durable interfaces."
+          ],
+          "image": "assets/images/project-cases/04_深圳资本市场学院_project.jpg",
+          "imageAlt": "Connecting facade expression with window performance",
+          "caption": "Manufacturer project photograph; the original source calls the project Shenzhen Capital Institute."
+        },
+        {
+          "title": "Shading, glazing and material selection in Shenzhen",
+          "paragraphs": [
+            "In Shenzhen’s climate, insulation, shading and daylight should be addressed together. With larger glass areas, solar gains and shading can be as significant as frame heat transfer for cooling demand and comfort near windows.",
+            "Horizontal overhangs can reduce higher-angle sunlight, while low-angle east and west exposure may require additional measures involving vertical shading, glazing selection and room use. Classroom and discussion-room divisions should account for boards, projection screens and seating to reduce reflections and uncomfortable contrast.",
+            "PVC finishes can help integrate frames with the facade, but surface temperature, thermal deformation and weathering of darker finishes need product-specific checks. The published case does not identify the exact profile series, glass composition or tested window performance. No unverified energy rating should be inferred from a sample or generic catalogue."
+          ],
+          "image": "assets/images/project-cases/04_深圳资本市场学院_profile.jpg",
+          "imageAlt": "Shading, glazing and material selection in Shenzhen",
+          "caption": "Lisheng co-extruded profile sample; not evidence of the installed institute cross-section."
+        },
+        {
+          "title": "Regular divisions still need project-specific structural checks",
+          "paragraphs": [
+            "Corner, end and higher-level windows can face different wind pressures and restraints even where the facade grid is regular. Frames, mullions and fixings require checks against actual conditions. Larger glass units also need coordinated support blocks and frame-deflection limits to avoid harmful glass-edge loading or loss of gasket compression.",
+            "Aluminum and PVC respond differently to temperature. Composite interfaces, frame corners and hardware connections should be assessed for loads, temperature cycles and long-term stability. Interfaces with solid walls, overhangs and metal components need defined waterproofing, seal laps and movement joints; visual continuity does not justify rigid construction everywhere.",
+            "Corrosion protection, dissimilar-metal contact and load transfer to the primary structure need attention. Repeated openings benefit from common setting-out lines and tolerances, with mock-ups confirming frame depth, sealant-joint widths and drainage positions before bulk fabrication."
+          ],
+          "image": "assets/images/project-cases/facade.png",
+          "imageAlt": "Regular divisions still need project-specific structural checks",
+          "caption": "Original Chinese-language illustration: coordinating window divisions, shading and daylight."
+        },
+        {
+          "title": "A quality loop from detailing to maintenance",
+          "paragraphs": [
+            "Quiet meeting and discussion rooms need a continuous acoustic boundary formed by glazing, sash seals and installation joints, coordinated with ventilation. Opening parts should remain easy to operate while meeting floor-level and occupancy-related safety requirements. High or inaccessible windows need planned cleaning and maintenance access.",
+            "Performance verification of representative window types should be followed by site checks of seals, hardware fixing, drainage and operation, not merely facade alignment. Maintenance records should cover gasket ageing, lock adjustments, glazing replacement and perimeter leakage, using clearly specified replacement parts.",
+            "The lesson is to treat co-extruded windows as engineered components that also shape architectural expression. Appearance must align with overhangs, walls and glazing divisions, while load capacity, thermal behaviour, sealing and access remain verifiable throughout service life."
+          ],
+          "image": "assets/images/project-cases/maintenance.png",
+          "imageAlt": "A quality loop from detailing to maintenance",
+          "caption": "Original Chinese-language illustration: quality control from detailed design through maintenance."
+        },
+        {
+          "title": "Sources and project information",
+          "paragraphs": [
+            "This article is an English adaptation of the supplied case study and publicly attributed manufacturer references. It does not establish a Likesun supply scope or independently certify project performance. Manufacturer sample images illustrate products and should not be treated as proof of the exact sections installed."
+          ],
+          "sources": [
+            {
+              "label": "Guangzhou Lisheng: Shenzhen Capital Institute project case",
+              "url": "http://www.lisheng138.com/gongchenganli/110.html"
+            },
+            {
+              "label": "Guangzhou Lisheng: co-extruded profile 003",
+              "url": "http://www.lisheng138.com/lvsugongjichuang/65.html"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Guangzhou Lisheng: Shenzhen Capital Institute project case",
+          "url": "http://www.lisheng138.com/gongchenganli/110.html"
+        },
+        {
+          "label": "Guangzhou Lisheng: co-extruded profile 003",
+          "url": "http://www.lisheng138.com/lvsugongjichuang/65.html"
+        }
+      ]
+    }
+  ],
+  "newsArticles": [
+    {
+      "id": "news-understanding-coextruded-profiles",
+      "date": "2026-11-09",
+      "eyebrow": "Materials & Technology",
+      "title": "Aluminum-Plastic Co-Extruded Profiles: What to Check Before You Specify",
+      "cardTitle": "Understanding aluminum-plastic co-extrusion",
+      "lead": "A composite profile needs to be assessed as part of a complete window, door or curtain wall. Here are the material, geometry and interface questions that help turn an initial product enquiry into a useful technical review.",
+      "summary": "Understand the aluminum-plastic interface, thermal paths and project information needed before selecting a co-extruded profile.",
+      "heroImage": "assets/images/product-home-windows-doors.jpg",
+      "sections": [
+        {
+          "title": "Start with the application, not just the section outline",
+          "paragraphs": [
+            "Aluminum-plastic co-extrusion combines an aluminum component with a co-extruded plastic layer. The resulting geometry and material interface influence how the profile behaves. A similar external shape does not establish equivalence with an existing aluminum section.",
+            "Begin by identifying whether the profile is intended for a curtain wall mullion, transom, window frame or door assembly. Each application brings different requirements for loads, hardware, seals, drainage and fabrication. The review should consider the assembly that will actually be supplied and installed."
+          ],
+          "image": "assets/images/product-home-window-closeup.jpg",
+          "imageAlt": "Window application illustrating the relationship between frame and glazing"
+        },
+        {
+          "title": "Review the thermal path and material interface",
+          "paragraphs": [
+            "A continuous aluminum path can conduct heat across a frame. Introducing a lower-conductivity material can change that heat-flow path, but the benefit depends on the exact cross-section, cavities, interfaces and surrounding construction.",
+            "Ask for the material specification, section drawings and relevant test or calculation conditions. Bonding, differential thermal movement and long-term service conditions also need consideration. A concept diagram explains the principle; it is not a substitute for a verified product drawing."
+          ],
+          "image": "assets/images/technology-thermal-coextrusion.png",
+          "imageAlt": "Conceptual thermal diagram of an aluminum-plastic co-extruded profile",
+          "caption": "Concept illustration; selected product geometry and performance require confirmation."
+        },
+        {
+          "title": "Check the complete assembly",
+          "paragraphs": [
+            "Profile selection should be coordinated with glazing thickness, gaskets, hardware, fixing positions and perimeter connections. A change in frame geometry can affect more than appearance: it may alter glass support, drainage routes or the available space for hardware.",
+            "Before replacing an existing section, confirm structural suitability and compatibility with the full system. Where air, water, acoustic or fire performance is specified, identify the evidence required for that particular configuration rather than assuming one result applies to every assembly."
+          ]
+        },
+        {
+          "title": "Prepare a practical enquiry package",
+          "paragraphs": [
+            "A useful first enquiry includes the project location, intended application, drawings, approximate quantities and performance targets. Share the existing system details when a replacement is being considered.",
+            "Likesun Building can use these inputs to discuss profile options and define the scope of thermal, structural and connection review. Tooling, production lead time and final suitability should be agreed for the selected section and order."
+          ],
+          "bullets": [
+            "Application and project location",
+            "Section and assembly drawings",
+            "Glazing, hardware and fixing information",
+            "Thermal targets, spans, wind pressure and quantities"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "news-window-u-value-explained",
+      "date": "2026-11-09",
+      "eyebrow": "Thermal Performance",
+      "title": "Frame U-Value and Whole-Window U-Value: How to Compare Performance",
+      "cardTitle": "Read window U-values with confidence",
+      "lead": "A quoted U-value is only useful when you know what it describes. Frame geometry, glazing, edge details and window size all affect the thermal performance of a complete window.",
+      "summary": "Learn why a profile result cannot replace a whole-window assessment, and which calculation inputs to request.",
+      "heroImage": "assets/images/product-american-casement-window.jpg",
+      "sections": [
+        {
+          "title": "First identify what the number represents",
+          "paragraphs": [
+            "U-value describes heat transfer through a construction under defined conditions. A lower value indicates less heat transfer under those conditions, but comparisons are only meaningful when the scope and assumptions are consistent.",
+            "A frame U-value describes the frame component. A glazing U-value describes the glazing. A whole-window U-value combines the frame and glazing areas with heat transfer at their junction. These values answer different questions and should not be presented as interchangeable."
+          ]
+        },
+        {
+          "title": "Window size and glass edges change the result",
+          "paragraphs": [
+            "Two windows using the same profile and glass can have different whole-window results if their dimensions or opening arrangements differ. The relative amounts of frame and glazing change, as does the length of the glass edge.",
+            "Spacer details and the frame-glass junction also influence heat transfer. For curtain walls, the calculation must reflect the relevant facade arrangement, including mullions, transoms and infill interfaces. Confirm whether the reported result represents a complete window or a defined curtain wall assembly."
+          ],
+          "image": "assets/images/technology-thermal-coextrusion.png",
+          "imageAlt": "Conceptual illustration of heat transfer through a composite profile",
+          "caption": "A material concept diagram does not establish a tested whole-window U-value."
+        },
+        {
+          "title": "Compare like-for-like calculations",
+          "paragraphs": [
+            "Request the calculation method, section geometry, material inputs, glazing build-up, unit dimensions and boundary conditions behind the result. If one quotation uses a fixed window and another an opening window, ask for a comparison using the configuration required by the project.",
+            "Thermal transmission is only one part of the specification. Solar exposure, shading, air leakage and ventilation affect building performance too. Condensation risk needs a review of surface temperatures and the intended indoor and outdoor conditions; a single U-value does not answer that question by itself."
+          ],
+          "bullets": [
+            "Confirm whether the value is for frame, glazing, window or facade",
+            "Use the same dimensions and opening configuration",
+            "Check glazing and spacer details",
+            "Request calculation assumptions and supporting documentation"
+          ]
+        },
+        {
+          "title": "Define the target before selecting the profile",
+          "paragraphs": [
+            "Send the project location, target thermal performance, proposed glazing and opening sizes to the design team early. These inputs help identify whether the frame, glass or connection details are likely to need further development.",
+            "For aluminum-plastic co-extruded profiles, request an assessment of the selected section within the proposed assembly. Likesun Building can discuss the analysis scope and documentation required for the project rather than relying on a generic material claim."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "news-curtain-wall-structural-review",
+      "date": "2026-11-09",
+      "eyebrow": "Facade Engineering",
+      "title": "Curtain Wall Mullions and Transoms: A Checklist Before Profile Selection",
+      "cardTitle": "Plan the structural review before choosing a profile",
+      "lead": "Selecting a curtain wall profile starts with the loads, spans and support arrangement. Coordinating these inputs early helps the team develop a section and connection strategy suited to the building.",
+      "summary": "A practical guide to wind pressure, spans, deflection, connections and fabrication inputs for curtain wall framing.",
+      "heroImage": "assets/images/product-glass-curtain-wall.jpg",
+      "sections": [
+        {
+          "title": "Establish the design inputs",
+          "paragraphs": [
+            "Facade framing transfers loads through a chain of components and connections to the primary structure. The review therefore needs more than a profile drawing. Building height, location, facade zones, support conditions and glazing layout all influence the design.",
+            "Use project-specific design wind pressures supplied or confirmed by the responsible designer. Corner zones and different elevations may require different pressures. Do not assume a single generic wind speed or pressure covers the entire building."
+          ],
+          "bullets": [
+            "Design wind pressures and facade zones",
+            "Mullion spans and transom spacing",
+            "Support locations and movement requirements",
+            "Glazing dimensions, weight and support arrangement"
+          ]
+        },
+        {
+          "title": "Check strength and serviceability together",
+          "paragraphs": [
+            "A section can require assessment for bending, shear, local effects and deflection. The applicable checks depend on the material model, geometry and structural arrangement. For a composite profile, the contribution of each material and the behavior of the interface must be supported by appropriate information.",
+            "Deflection limits need coordination with glazing, seals and the project specification. Reducing material quantity without reviewing stiffness and connection behavior can create difficulties even when a preliminary strength check appears satisfactory."
+          ],
+          "image": "assets/images/technology-wind-load-coextrusion.png",
+          "imageAlt": "Conceptual structural review diagram for co-extruded curtain wall framing",
+          "caption": "Conceptual diagram; loads, restraints and calculations must be established for the actual project."
+        },
+        {
+          "title": "Develop the connections alongside the profile",
+          "paragraphs": [
+            "Splices, anchors, fasteners and perimeter interfaces form part of the load path. They also need to accommodate installation tolerances and the movement expected from temperature changes or the supporting structure.",
+            "Confirm how glass weight is supported, where movement is allowed and how the framing interfaces with adjacent construction. Drainage and weather seals should be coordinated with the structural details so that one requirement does not undermine another."
+          ],
+          "image": "assets/images/technology-bim-coextrusion.png",
+          "imageAlt": "Conceptual connection and interface coordination diagram",
+          "caption": "Illustrative coordination concept, not a fabrication or installation drawing."
+        },
+        {
+          "title": "Agree deliverables and review responsibilities",
+          "paragraphs": [
+            "Before fabrication, identify the required calculations, section drawings, connection details and review stages. Record which dimensions are preliminary and which must be confirmed by site measurement or the primary structure designer.",
+            "Likesun Building can discuss profile recommendations and engineering support using the facade drawings and design inputs. Project acceptance, local approvals and final design responsibilities should be agreed with the responsible project professionals."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "news-comparing-low-carbon-profiles",
+      "date": "2026-11-09",
+      "eyebrow": "Materials & Carbon",
+      "title": "Comparing Low-Carbon Facade Profiles: Look Beyond Aluminum Weight",
+      "cardTitle": "Compare facade carbon with the right evidence",
+      "lead": "Using less aluminum can change a profile material inventory, but it does not establish the carbon footprint of a finished system. A useful comparison starts with equivalent performance and clearly defined assessment boundaries.",
+      "summary": "Understand material inventories, lifecycle boundaries and the evidence needed for fair comparisons of facade profiles.",
+      "heroImage": "assets/images/low-carbon-facade.jpg",
+      "sections": [
+        {
+          "title": "Start with equivalent technical requirements",
+          "paragraphs": [
+            "Compare profiles that meet the same project requirements for spans, loads, thermal performance, durability and assembly compatibility. Comparing two sections by weight alone can be misleading if one needs additional reinforcement, closer supports or different glazing.",
+            "For an aluminum-plastic co-extruded option, account for both materials and any additional components needed in the assembly. Record the basis of comparison, such as a defined length of profile or a complete facade area with the same performance requirements."
+          ]
+        },
+        {
+          "title": "Build a complete material and production inventory",
+          "paragraphs": [
+            "Material quantities are an important starting point. Useful inputs include aluminum and plastic masses, material grades, finishes, manufacturing losses and relevant production energy data. The origin and quality of the data should be documented.",
+            "Recycled content and production routes can influence results, but they should be supported by supplier information. Avoid treating an assumed recycled percentage or a generic industry average as a verified characteristic of a specific product."
+          ],
+          "image": "assets/images/technology-lifecycle-coextrusion.png",
+          "imageAlt": "Conceptual lifecycle assessment diagram for a composite facade profile",
+          "caption": "Lifecycle assessment concept; the illustration is not a verified environmental declaration."
+        },
+        {
+          "title": "Keep assessment boundaries consistent",
+          "paragraphs": [
+            "Check whether a result covers raw materials and manufacturing only, or also transport, installation, use, maintenance and end-of-life scenarios. Results with different boundaries should not be compared as if they measure the same thing.",
+            "Operational energy implications also need a building-level assessment. A change in window or facade thermal performance does not translate into a universal percentage saving: climate, glazing, shading, air leakage and building use all affect the outcome."
+          ],
+          "bullets": [
+            "Use the same functional basis and technical performance",
+            "Identify the lifecycle stages included",
+            "Document data sources and assumptions",
+            "Separate calculated product data from independently verified declarations"
+          ]
+        },
+        {
+          "title": "Ask for evidence matched to the project",
+          "paragraphs": [
+            "An Environmental Product Declaration is a structured disclosure based on defined rules and verification requirements. A preliminary carbon calculation or supplier material inventory should not be described as a certified EPD.",
+            "Share the project reporting requirements, intended comparison and available product data with the assessment team. Likesun Building can discuss material data preparation and the scope of LCA or EPD support; any independent verification and acceptance requirements need to be confirmed separately."
+          ]
+        }
+      ]
+    }
+  ],
+  "news": {
+    "title": "Related news",
+    "description": "Company updates, project stories and insights on aluminum-plastic co-extrusion."
+  },
+  "contact": {
+    "email": "laozhiyuan0309@gmail.com",
+    "accounts": [
+      {
+        "platform": "whatsapp",
+        "label": "Janechoi",
+        "account": "+8613560061803"
+      },
+      {
+        "platform": "whatsapp",
+        "label": "laozhiyuan",
+        "account": "+8613560050309"
+      },
+      {
+        "platform": "facebook",
+        "label": "laozhiyuan",
+        "account": "https://www.facebook.com/profile.php?id=100081917993680"
+      },
+      {
+        "platform": "instagram",
+        "label": "laozhiyuan",
+        "account": "https://www.instagram.com/zhiyuanlao/"
+      },
+      {
+        "platform": "linkedin",
+        "label": "laozhiyuan",
+        "account": "https://www.linkedin.com/in/%E6%99%BA%E6%BA%90-%E5%8A%B3-325807443/"
+      }
+    ]
+  },
+  "profileParameters": {
+    "title": "Curtain wall profile parameters",
+    "intro": "Aluminum-plastic co-extruded curtain wall framing is our core focus. Compare the available series, review the evidence and define the section for your project. Window and door profiles are supporting options.",
+    "notes": "Series names identify product families; they do not establish wall thickness, structural capacity or whole-facade thermal performance. Request the selected section drawing and project-specific verification.",
+    "series": [
+      {
+        "name": "120 series",
+        "application": "Curtain wall framing",
+        "construction": "Aluminum-plastic co-extruded composite",
+        "details": "Listed in the supplied 120 / 150 / 180 curtain wall product illustration. Confirm exact dimensions, aluminum thickness and section properties against the selected drawing."
+      },
+      {
+        "name": "150 series",
+        "application": "Curtain wall framing",
+        "construction": "Aluminum-plastic co-extruded composite",
+        "details": "Intermediate series listed in the supplied product illustration. Span, wind pressure, glass weight and connection requirements govern selection."
+      },
+      {
+        "name": "180 series",
+        "application": "Curtain wall framing",
+        "construction": "Project-specific half-clad configuration documented in the 2022 thermal study",
+        "details": "The cited Nansha hospital study describes a 180 mm section. This does not establish identical geometry or performance for every 180-series product."
+      }
+    ],
+    "evidence": [
+      {
+        "name": "Studied curtain wall section",
+        "value": "180 mm",
+        "scope": "Half-clad framing in the Nansha hospital research case; not a universal product depth specification.",
+        "source": "Jiang et al., Architecture Technology, Vol.53 No.1, 2022, pp.115–118, section 1.2."
+      },
+      {
+        "name": "Foamed-plastic thermal conductivity",
+        "value": "0.17 W/(m·K)",
+        "scope": "Material input used in the paper; not a frame or whole-curtain-wall U-value.",
+        "source": "Same paper, section 2.3."
+      },
+      {
+        "name": "Study glazing",
+        "value": "8 + 12A + 8 double-silver Low-E",
+        "scope": "Toughened insulating glazing; paper reports glass U-value 1.67 W/(m²·K).",
+        "source": "Same paper, section 2.3."
+      },
+      {
+        "name": "Calculated curtain wall U-value",
+        "value": "2.85 W/(m²·K)",
+        "scope": "Specific study unit and Guangzhou boundary conditions, indoor 20°C / outdoor 3°C. Not a product-wide certified value.",
+        "source": "Same paper, sections 2.2–2.5."
+      },
+      {
+        "name": "Comparison curtain wall U-value",
+        "value": "2.93 W/(m²·K)",
+        "scope": "Ordinary aluminum comparison in the same study, approximately 3% higher. No universal energy-saving percentage is implied.",
+        "source": "Same paper, section 3."
+      }
+    ],
+    "request": "For a project quotation, send spans, design wind pressures, support layout, glazing build-up and thermal targets. Request section dimensions, aluminum thickness, mass per metre, section properties, connection details and configuration-specific performance documentation."
+  },
+  "manufacturing": {
+    "title": "From material selection\nto a consistent profile.",
+    "description": "A coordinated manufacturing route connects material formulation, co-extrusion and finishing with the requirements of curtain wall fabrication.",
+    "steps": [
+      {
+        "title": "Select & prepare",
+        "text": "Review aluminum grade and temper, resin formulation and batch records. Prepare the aluminum surface and select polymer additives for the intended exposure.",
+        "image": "assets/images/technology/polymer-preparation.jpg",
+        "alt": "Polymer formulation and raw material preparation illustration"
+      },
+      {
+        "title": "Co-extrude & cool",
+        "text": "Coordinate polymer temperature, tooling and line speed as the polymer is extruded onto the prepared aluminum section. Controlled cooling stabilizes the profile geometry.",
+        "image": "assets/images/technology/co-extrusion-line.jpg",
+        "alt": "Co-extrusion and profile cooling line illustration"
+      },
+      {
+        "title": "Machine & finish",
+        "text": "Cut and machine the selected section to the fabrication drawings. Coordinate anodized or coated aluminum finishes and polymer surface options with the application.",
+        "image": "assets/images/technology/machining-finishing.png",
+        "alt": "Profile machining, finishing and inspection illustrations"
+      },
+      {
+        "title": "Inspect & verify",
+        "text": "Check critical dimensions, surface appearance and interface adhesion. Review mechanical and weathering test evidence for the selected material and profile.",
+        "image": "assets/images/technology/profile-inspection.jpg",
+        "alt": "Dimensional inspection of aluminum material illustration"
+      }
+    ],
+    "imageNote": "Process illustrations from our technical presentation."
+  },
+  "durability": {
+    "title": "Designed around exposure.\nDetailed for the building.",
+    "description": "Durability starts with the material formulation and continues through the finish, seals and facade interfaces.",
+    "items": [
+      {
+        "title": "UV & weather resistance",
+        "text": "UV-stabilized polymer formulations and suitable surface finishes help maintain appearance under sunlight and moisture. Review accelerated ageing results for colour change, cracking and retained properties."
+      },
+      {
+        "title": "Temperature & coastal exposure",
+        "text": "Consider temperature cycling, differential movement and salt exposure together. Select the aluminum finish, polymer surface and drainage details for the project location."
+      },
+      {
+        "title": "Fire performance & detailing",
+        "text": "Review reaction-to-fire evidence for the specified composite product alongside the facade fire strategy. Cavity barriers, perimeter fire stopping and joints require coordinated system detailing."
+      }
+    ],
+    "note": "Material reaction-to-fire classification does not establish the fire resistance of a complete facade. Ask for test reports and the applicable product configuration.",
+    "image": "assets/images/technology/facade-performance.png",
+    "alt": "Concept illustration of facade performance assessment",
+    "imageCaption": "Facade performance: considered from the material to the complete assembly."
+  }
+}

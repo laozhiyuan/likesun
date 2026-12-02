@@ -1,0 +1,17 @@
+{
+  "name": "likesun-building",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-11-18",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "likesun-building-cms",
+      "database_id": "REPLACE_ON_DEPLOY"
+    }
+  ]
+}

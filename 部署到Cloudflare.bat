@@ -1,0 +1,14 @@
+@echo off
+chcp 65001 >nul
+cd /d "%~dp0"
+where node >nul 2>nul
+if errorlevel 1 (
+ echo 请先安装 Node.js 22 或更新的 LTS 版本：https://nodejs.org/
+ pause
+ exit /b 1
+)
+call npm install
+if errorlevel 1 goto end
+node deploy.mjs
+:end
+pause
