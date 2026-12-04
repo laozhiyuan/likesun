@@ -1,0 +1,7 @@
+﻿后台循环跳转修复包
+
+将本包解压到原 Cloudflare 部署文件夹覆盖同名文件，双击“更新已部署网站.bat”。
+保留原 wrangler.jsonc。不会初始化或覆盖数据库、图片、内容和密码。
+部署成功后访问 https://likesun.buildwisesourcing.com/admin ，必要时使用无痕窗口重新打开。
+修复原因：Worker 把 /admin 改写为 /admin.html，与 Cloudflare 默认移除 .html 的跳转冲突。
+本包已修复该循环，并兼容文章的无扩展名地址。

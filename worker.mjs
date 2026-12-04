@@ -14,7 +14,7 @@ export default {async fetch(req,env){
  const url=new URL(req.url),path=url.pathname,db=env.DB;
  const token=(req.headers.get('cookie')||'').match(/(?:^|;\s*)admin_session=([a-f0-9]+)/)?.[1]||'';
  const auth=async()=>!!(token&&await db.prepare('SELECT token FROM sessions WHERE token=? AND expires>?').bind(token,Date.now()).first());
- const content=async()=>await get(db,'content')||initial;
+ const content=async()=>{const saved=await get(db,'content');return saved?{...saved,studio:saved.studio||initial.studio}:initial;};
  if(req.method==='POST'&&path.startsWith('/api/')){
   if(req.headers.get('origin')!==url.origin)return json({error:'Invalid request origin'},403);
  }
@@ -59,11 +59,11 @@ export default {async fetch(req,env){
   const id=path.slice(9);const image=await db.prepare('SELECT mime,parts FROM images WHERE id=?').bind(id).first();
   if(image){const chunks=await db.prepare('SELECT data FROM image_chunks WHERE id=? ORDER BY part').bind(id).all();if(chunks.results.length!==image.parts)throw new Error('Incomplete image');return new Response(new Blob(chunks.results.map(r=>new Uint8Array(r.data))),{headers:{'content-type':image.mime,'cache-control':'public,max-age=31536000,immutable','x-content-type-options':'nosniff'}});}
  }
- const target=new URL(req.url);if(path==='/admin')target.pathname='/admin.html';
+ const target=new URL(req.url); // Let Cloudflare resolve extensionless HTML URLs without rewriting them back to .html.
  const res=await env.ASSETS.fetch(new Request(target,req));
  if(res.headers.get('content-type')?.includes('text/html')){
-  let html=await res.text();if(path==='/'||path==='/index.html')html=injectIndex(html,await content());
-  if(path==='/article.html'){const id=url.searchParams.get('id')||'';if(/^(project-|news-)/.test(id)){const c=await content();const a=[...(c.projectArticles||[]),...(c.newsArticles||[])].find(a=>a.id===id)||null;html=html.replace('</head>',`<script>window.__MANAGED_ARTICLE__=${safeJsonForHtml(a)};</script></head>`);}}
+  let html=await res.text();if(path==='/'||path==='/index.html'||path==='/index')html=injectIndex(html,await content());
+  if(path==='/article.html'||path==='/article'){const id=url.searchParams.get('id')||'';if(/^(project-|news-)/.test(id)){const c=await content();const a=[...(c.projectArticles||[]),...(c.newsArticles||[])].find(a=>a.id===id)||null;html=html.replace('</head>',`<script>window.__MANAGED_ARTICLE__=${safeJsonForHtml(a)};</script></head>`);}}
   return new Response(html,{status:res.status,headers:{'content-type':'text/html; charset=utf-8','cache-control':'no-store','x-content-type-options':'nosniff'}});
  }
  return res;
