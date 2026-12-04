@@ -113,3 +113,6 @@
 #contact .social-contact>p{margin-bottom:0}
 #main #contact .social-accounts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:16px;margin-top:18px}
 #contact .social-account{min-width:0}
+
+/* Editable studio referral */
+#main .studio-referral{display:flex;align-items:center;justify-content:space-between;gap:26px;background:#edf2f0;border-top:1px solid var(--line);padding-top:32px;padding-bottom:32px}.studio-referral h2{font-size:clamp(25px,3vw,38px);margin:0;line-height:1.2}.studio-referral a{font-size:15px;line-height:1.6;border-bottom:1px solid var(--green);padding:8px 0}.studio-referral a:hover{color:var(--green)}@media(max-width:760px){#main .studio-referral{flex-direction:column;align-items:flex-start;gap:12px}}

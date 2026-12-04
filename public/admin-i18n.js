@@ -1,6 +1,10 @@
 var adminLanguage = "zh";
 try { adminLanguage = localStorage.getItem("likesun-admin-language") === "en" ? "en" : "zh"; } catch (error) {}
 var adminTranslations = [
+["Studio referral","工作室入口"],
+["Studio headline","工作室宣传语"],
+["Studio link text","入口链接文字"],
+["Studio website URL","工作室网址"],
 ["Weather and fire performance","耐候与防火设计"],
 ["Manufacturing process","生产工艺流程"],
 ["Technical item","技术要点"],
